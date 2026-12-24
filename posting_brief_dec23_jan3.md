@@ -25,8 +25,8 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 24, 10:12 AM PT. Replace any earlier version of these; don't post them twice.
-- Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new audio, warmer color). Also its 1:45 PM story.
+Latest update: Dec 24, 10:25 AM PT. Replace any earlier version of these; don't post them twice.
+- Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new crisp audio, warmer color). Also its 1:45 PM story.
 - Dec 24, 3:00 PM: Now boarding: Cali (Lashmas Eve) (new photo of Cali)
 - Dec 25, 12:00 PM: Have a pink little Christmas (Charles) (new item)
 - Dec 26, 1:00 PM: Meet Neekko (new item)
