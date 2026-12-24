@@ -16,6 +16,25 @@ How to do it:
 4. Use each caption exactly as written, links and hashtags included. Where a platform's limit is shorter (X allows 280 characters), keep the first sentence, the Shop link and 2 to 3 hashtags.
 5. On Reels, TikToks and Shorts, add an upbeat trending sound in the app when the platform lets you choose one.
 6. Only stop if a site makes me log in or verify. When you're done, give me a short list of what was scheduled on each platform and anything that failed.
+7. Never post the same item twice. Before you post or schedule an item, check that platform (published posts and the scheduled list) for one with the same caption or media. If it's already there and not listed under "Updated items" below, skip it.
+8. Updated items: the items in the "Updated items" list below were re-edited after this brief was first shared. For each one:
+   - Already scheduled but not yet live: delete the scheduled version and schedule the new media and caption in the same time slot.
+   - Already live: delete the old post on that platform, then post the new version right away. On Instagram and Facebook, if only the caption changed, edit the caption instead of deleting.
+   - Not posted yet: just post the new version as normal.
+   Each item is posted once per platform: the new version replaces the old one, never in addition to it.
+9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
+
+## Updated items (re-edited after Dec 23, 7:42 PM PT)
+Latest update: Dec 24, 10:12 AM PT. Replace any earlier version of these; don't post them twice.
+- Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new audio, warmer color). Also its 1:45 PM story.
+- Dec 24, 3:00 PM: Now boarding: Cali (Lashmas Eve) (new photo of Cali)
+- Dec 25, 12:00 PM: Have a pink little Christmas (Charles) (new item)
+- Dec 26, 1:00 PM: Meet Neekko (new item)
+- Dec 26, 3:00 PM: Now boarding: Neekko, Kwanzaa edition (new image and caption)
+- Dec 26, 5:00 PM: Kwanzaa day 1: Umoja, give back with us (new reel and caption)
+- Dec 26, 6:00 PM: Tap to shop: 7-Piece Lash Strip Collection (new item)
+- Dec 28, 4:00 PM: Kwanzaa day 3: Pass the fan (new image)
+
 
 ## Wednesday, December 23
 
