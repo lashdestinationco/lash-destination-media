@@ -25,8 +25,9 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 24, 10:16 AM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 24, 10:24 AM PT. Replace any earlier version of these; don't post them twice.
 - Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new crisp audio, warmer color). Also its 1:45 PM story.
+- Dec 24, 2:00 PM: Merry Lashmas Eve: Cali with the DIY Cluster Lash Kit (new audio, cuts timed to the beat drop)
 - Dec 24, 3:00 PM: Now boarding: Cali (Lashmas Eve) (new photo of Cali)
 - Dec 25, 12:00 PM: Have a pink little Christmas (Charles) (new item)
 - Dec 26, 1:00 PM: Meet Neekko (new item)
@@ -186,6 +187,7 @@ NEW REEL: Merry Lashmas Eve. Tap to watch.
 ### 2:00 PM: Merry Lashmas Eve: Cali with the DIY Cluster Lash Kit
 - Post to: Instagram Reel, Facebook Reel, TikTok, YouTube Short, X
 - Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/cali_reel_lashmas.mp4
+- Sound: the music is already in the video. Keep its original audio; do not add a trending sound.
 - Caption:
 ```
 Merry Lashmas Eve from Cali. 🎄💋 It's not too late to gift someone a DIY Cluster Lash Kit: pre-made clusters plus bond & seal, salon lashes at home in about 10 minutes.
