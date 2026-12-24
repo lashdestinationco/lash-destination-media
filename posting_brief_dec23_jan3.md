@@ -334,17 +334,24 @@ Book: https://lashdestination.com
 #LashDestination #LashFam #BookTheBlink #LALashes #Royalty
 ```
 
-### 3:00 PM: Now boarding: Neekko
+### 3:00 PM: Now boarding: Neekko, Kwanzaa edition
 - Post to: Instagram post, Facebook post, X
-- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/now_boarding_neekko.jpg
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/now_boarding_neekko_kw.jpg
 - Caption:
 ```
-Now boarding: Neekko. From bare to royalty. Seat: the chair. Class: main character. Carry-on: the 7-Piece Lash Strip Collection ($98). Your lashes, your way, your destination.
+Now boarding: Neekko. 🖤❤️💚
 
+From bare to royalty. Crown in hand, Lash Fam by her side. On Umoja, we board together.
+
+Flight LD 1226. Gate: link in bio. Seat: the chair. Class: first class.
+
+The first 10 orders today give 20% toward Education Is Key.
+
+Featured: 7-Piece Lash Strip Collection ($98)
 Shop: https://lashdestination.com/shop
 Book: https://lashdestination.com
 .
-#LashDestination #LashFam #BookTheBlink #LALashes #Royalty #NowBoarding
+#Kwanzaa #Umoja #7DaysOfLashing #GiveBack #EducationIsKey #LashDestination #LashFam
 ```
 
 ### 4:45 PM: Education is key: trim from the outer corner
@@ -363,18 +370,24 @@ Book: https://lashdestination.com
 #HappyKwanzaa #Kwanzaa #7DaysOfLashing #Umoja #EducationIsKey #LashSchool #LashDestination #LashFam
 ```
 
-### 5:00 PM: Kwanzaa day 1: Meet Neekko
+### 5:00 PM: Kwanzaa day 1: Umoja, give back with us
 - Post to: Instagram Reel, Facebook Reel, TikTok, YouTube Short, X
 - Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_reel_nk.mp4
 - Caption:
 ```
-Happy Kwanzaa. Day 1 of our 7 Days of Lashing is Umoja, unity. Meet Neekko, the royal, and that slow, sultry stare.
+Happy Kwanzaa. Day 1 is Umoja: unity. 🖤❤️💚
+
+We rise together. The first 10 people to shop with us today help give back: 20% of their order goes toward Education Is Key.
+
+Neekko's pick: the 7-Piece Lash Strip Collection in our crown case. Your lashes. Their education. One Lash Fam.
+
+That's Umoja.
 
 Featured: 7-Piece Lash Strip Collection ($98)
 Shop: https://lashdestination.com/shop
 Book: https://lashdestination.com
 .
-#HappyKwanzaa #Kwanzaa #7DaysOfLashing #Umoja #LashDestination #LashFam
+#Kwanzaa #Umoja #7DaysOfLashing #GiveBack #EducationIsKey #LashDestination #LashFam
 ```
 
 ### 6:00 PM: Tap to shop: 7-Piece Lash Strip Collection
