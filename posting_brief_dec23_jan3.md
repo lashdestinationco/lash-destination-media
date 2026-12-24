@@ -1,5 +1,5 @@
 # Lash Destination: everything from tonight (Dec 23) through Jan 3
-62 social posts. Paste everything below the line into Claude in Chrome.
+63 social posts. Paste everything below the line into Claude in Chrome.
 
 ---
 
@@ -206,6 +206,20 @@ Book: https://lashdestination.com
 ```
 
 ## Friday, December 25
+
+### 12:00 PM: Have a pink little Christmas (Charles)
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/ch_pink_xmas.jpg
+- Caption:
+```
+Have a pink little Christmas. 🎀🎄 Merry Lashmas from Charles and the whole Lash Destination family. Today only, take 20% off everything with code LASHMAS20. Charles's pick: the DIY Cluster Lash Kit, salon clusters at home in about 10 minutes.
+
+Featured: DIY Cluster Lash Kit ($35)
+Shop: https://lashdestination.com/shop
+Book: https://lashdestination.com
+.
+#PinkChristmas #MerryLashmas #ChristmasDay #DIYLashes #ClusterLashes #LashDestination #LashFam
+```
 
 ### 5:00 PM: Merry Lashmas from Charles
 - Post to: Instagram post, Facebook post, X
