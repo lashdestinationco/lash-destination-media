@@ -1,5 +1,5 @@
 # Lash Destination: everything from tonight (Dec 23) through Jan 3
-63 social posts. Paste everything below the line into Claude in Chrome.
+66 social posts. Paste everything below the line into Claude in Chrome.
 
 ---
 
@@ -321,6 +321,32 @@ Book: https://lashdestination.com
 #HappyKwanzaa #Kwanzaa #7DaysOfLashing #Umoja #LashDestination #LashFam
 ```
 
+### 1:00 PM: Meet Neekko
+- Post to: Instagram Reel, Facebook Reel, TikTok, YouTube Short, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/w05_monique_v1_meet.mp4
+- Caption:
+```
+Meet Neekko, The Royal. This is her 3 days on the Lash Destination feed. Watch her full look in the official Lash Destination commercial on our YouTube.
+
+Shop: https://lashdestination.com/shop
+Book: https://lashdestination.com
+.
+#LashDestination #LashFam #BookTheBlink #LALashes #Royalty
+```
+
+### 3:00 PM: Now boarding: Neekko
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/now_boarding_neekko.jpg
+- Caption:
+```
+Now boarding: Neekko. From bare to royalty. Seat: the chair. Class: main character. Carry-on: the 7-Piece Lash Strip Collection ($98). Your lashes, your way, your destination.
+
+Shop: https://lashdestination.com/shop
+Book: https://lashdestination.com
+.
+#LashDestination #LashFam #BookTheBlink #LALashes #Royalty #NowBoarding
+```
+
 ### 4:45 PM: Education is key: trim from the outer corner
 - Post to: Instagram post, Facebook post, X
 - Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_d1_edu.jpg
@@ -349,6 +375,16 @@ Shop: https://lashdestination.com/shop
 Book: https://lashdestination.com
 .
 #HappyKwanzaa #Kwanzaa #7DaysOfLashing #Umoja #LashDestination #LashFam
+```
+
+### 6:00 PM: Tap to shop: 7-Piece Lash Strip Collection
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/monique_p2_hd.jpg
+- Caption:
+```
+Tap to shop what's in Neekko's hand: the 7-Piece Lash Strip Collection ($98). Buy it without leaving the app: tap the product tag on Instagram, the orange cart on TikTok Shop, or Shop on our Facebook page. Or shop it at https://lashdestination.com/shop
+.
+#LashDestination #LashFam #BookTheBlink #LALashes #Royalty #TapToShop
 ```
 
 ## Sunday, December 27
