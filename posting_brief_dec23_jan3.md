@@ -145,22 +145,23 @@ Book: https://lashdestination.com
 #LashDestination #LashMood #BookTheBlink #LALashes
 ```
 
-### 1:30 PM: Merry Lashmas with Priscilla
+### 1:30 PM: Merry Lashmas Eve with Priscilla
 - Post to: Instagram Reel, Facebook Reel, TikTok, YouTube Short, X
 - Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/hol_christmas_reel_priscilla.mp4
+- Sound: the music is already in the video. Keep its original audio; do not add a trending sound.
 - Caption:
 ```
-Merry Lashmas from the Lash Destination family to yours. Priscilla's got the gift: 20% off today with code LASHMAS20. Shop at https://lashdestination.com/shop
+Merry Lashmas Eve from the Lash Destination family to yours. 🎄 Priscilla's got the gift: 20% off everything tomorrow, Christmas Day only, with code LASHMAS20. Shop at https://lashdestination.com/shop
 .
 #LashDestination #Lashmas #BookTheBlink #LALashes
 ```
 
-### 1:45 PM: Share: Merry Lashmas
+### 1:45 PM: Share: Merry Lashmas Eve
 - Post to: Instagram Story, Facebook Story
 - Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/hol_christmas_reel_priscilla.mp4
 - Caption:
 ```
-NEW REEL: Merry Lashmas. Tap to watch.
+NEW REEL: Merry Lashmas Eve. Tap to watch.
 ```
 
 ### 2:00 PM: Merry Lashmas Eve: Cali with the DIY Cluster Lash Kit
