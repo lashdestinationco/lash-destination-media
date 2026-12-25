@@ -25,13 +25,13 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 25, 9:31 AM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 25, 9:46 AM PT. Replace any earlier version of these; don't post them twice.
 - Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new crisp audio, warmer color). Also its 1:45 PM story.
 - Dec 24, 2:00 PM: Merry Lashmas Eve: Cali with the DIY Cluster Lash Kit (new original holiday track with bass and chimes, cuts timed to the beat)
 - Dec 24, 2:15 PM: Story: Merry Lashmas Eve with Cali (new item)
 - Dec 24, 3:00 PM: Now boarding: Cali (Lashmas Eve) (new photo of Cali)
-- Dec 25, 12:00 PM: Have a pink little Christmas (Charles) (new item)
-- Dec 25, 7:00 PM: Meet Charles (Christmas reel) (trimmed to 8.5 seconds)
+- Dec 25, 12:00 PM: Have a pink little Christmas (Charles) (new photo of Charles)
+- Dec 25, 7:00 PM: Meet Charles (Christmas reel) (trimmed to 8.5 seconds, pink Christmas border added)
 - Dec 26, 1:00 PM: Meet Neekko (new item)
 - Dec 26, 3:00 PM: Now boarding: Neekko, Kwanzaa edition (new image and caption)
 - Dec 26, 5:00 PM: Kwanzaa day 1: Umoja, give back with us (new reel and caption)
