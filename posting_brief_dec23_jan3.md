@@ -25,7 +25,7 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 25, 9:57 AM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 25, 2:25 PM PT. Replace any earlier version of these; don't post them twice.
 - Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new crisp audio, warmer color). Also its 1:45 PM story.
 - Dec 24, 2:00 PM: Merry Lashmas Eve: Cali with the DIY Cluster Lash Kit (new original holiday track with bass and chimes, cuts timed to the beat)
 - Dec 24, 2:15 PM: Story: Merry Lashmas Eve with Cali (new item)
@@ -40,6 +40,7 @@ Latest update: Dec 25, 9:57 AM PT. Replace any earlier version of these; don't p
 - Dec 26, 5:00 PM: Kwanzaa day 1: Umoja, give back with us (new reel and caption)
 - Dec 26, 6:00 PM: Tap to shop: 7-Piece Lash Strip Collection (new item)
 - Dec 28, 4:00 PM: Kwanzaa day 3: Pass the fan (new image)
+- Jan 3, 3:00 PM: DIY Diaries: Why book an appointment when you are the appointment? (new item)
 
 
 ## Wednesday, December 23
@@ -1068,6 +1069,24 @@ Shop: https://lashdestination.com/shop
 Book: https://lashdestination.com
 .
 #LashDestination #LashSchool #BookTheBlink #LALashes
+```
+
+### 3:00 PM: DIY Diaries: Why book an appointment when you are the appointment?
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/pq_diy_kit.jpg
+- Caption:
+```
+Why book an appointment when you are the appointment? 💅
+
+Salon-level clusters, 10 minutes, right from your couch. The DIY Cluster Lash Kit has the lashes, the bond, the seal and the tweezer. You bring the main character energy.
+
+Repost if you're your own lash tech now.
+
+Featured: DIY Cluster Lash Kit ($35)
+Shop: https://lashdestination.com/shop
+Book: https://lashdestination.com
+.
+#LashDestination #DIYLashes #ClusterLashes #LashFam #LALashes
 ```
 
 ### 7:00 PM: Launch post (day13.j)
