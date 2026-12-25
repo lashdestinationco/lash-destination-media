@@ -25,13 +25,16 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 25, 9:49 AM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 25, 9:57 AM PT. Replace any earlier version of these; don't post them twice.
 - Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new crisp audio, warmer color). Also its 1:45 PM story.
 - Dec 24, 2:00 PM: Merry Lashmas Eve: Cali with the DIY Cluster Lash Kit (new original holiday track with bass and chimes, cuts timed to the beat)
 - Dec 24, 2:15 PM: Story: Merry Lashmas Eve with Cali (new item)
 - Dec 24, 3:00 PM: Now boarding: Cali (Lashmas Eve) (new photo of Cali)
-- Dec 25, 12:00 PM: Have a pink little Christmas (Charles) (new photo of Charles)
-- Dec 25, 7:00 PM: Meet Charles (Christmas reel) (trimmed to 8.5 seconds, pink Christmas border added)
+- Dec 25, 12:00 PM: Have a pink little Christmas (Charles) (new photo of Charles, now a video with the holiday song)
+- Dec 25, 7:00 PM: Meet Charles (Christmas reel) (trimmed to 8.5 seconds, pink Christmas border, holiday song added)
+- Dec 25, 5:00 PM: Merry Lashmas from Charles (now a video with the holiday song)
+- Dec 25, 9:00 PM: Now boarding: Charles (now a video with the holiday song)
+- Dec 25, 9:45 PM: Lashes have no gender (holiday song added)
 - Dec 26, 1:00 PM: Meet Neekko (new item)
 - Dec 26, 3:00 PM: Now boarding: Neekko, Kwanzaa edition (new image and caption)
 - Dec 26, 5:00 PM: Kwanzaa day 1: Umoja, give back with us (new reel and caption)
@@ -241,8 +244,9 @@ Book: https://lashdestination.com
 ## Friday, December 25
 
 ### 12:00 PM: Have a pink little Christmas (Charles)
-- Post to: Instagram post, Facebook post, X
-- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/ch_pink_xmas.jpg
+- Post to: Instagram Reel, Facebook Reel, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/ch_pink_xmas_song.mp4
+- Sound: the holiday music is already in the video. Keep its original audio; do not add a trending sound.
 - Caption:
 ```
 Have a pink little Christmas. 🎀🎄 Merry Lashmas from Charles and the whole Lash Destination family. Today only, take 20% off everything with code LASHMAS20. Charles's pick: the DIY Cluster Lash Kit, salon clusters at home in about 10 minutes.
@@ -255,8 +259,9 @@ Book: https://lashdestination.com
 ```
 
 ### 5:00 PM: Merry Lashmas from Charles
-- Post to: Instagram post, Facebook post, X
-- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/ch_xmas.jpg
+- Post to: Instagram Reel, Facebook Reel, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/ch_xmas_song.mp4
+- Sound: the holiday music is already in the video. Keep its original audio; do not add a trending sound.
 - Caption:
 ```
 Merry Lashmas from Charles and the whole Lash Fam. 🎄
@@ -271,6 +276,7 @@ Book: https://lashdestination.com
 ### 7:00 PM: Meet Charles (Christmas reel)
 - Post to: Instagram Reel, Facebook Reel, TikTok, YouTube Short, X
 - Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/ch_reel_meet.mp4
+- Sound: the holiday music is already in the video. Keep its original audio; do not add a trending sound.
 - Caption:
 ```
 Meet Charles, the icon. Lashed for the holidays and not apologizing for it.
@@ -281,8 +287,9 @@ Book: https://lashdestination.com
 ```
 
 ### 9:00 PM: Now boarding: Charles
-- Post to: Instagram post, Facebook post, X
-- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/now_boarding_charles.jpg
+- Post to: Instagram Reel, Facebook Reel, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/now_boarding_charles_song.mp4
+- Sound: the holiday music is already in the video. Keep its original audio; do not add a trending sound.
 - Caption:
 ```
 Now boarding: Charles. From bare to the icon, flight LD 1225, first class. Clusters on. No rules. Cleared for takeoff. ✈️
@@ -315,6 +322,7 @@ Book: https://lashdestination.com
 ### 9:45 PM: Lashes have no gender
 - Post to: Instagram Reel, Facebook Reel, TikTok, YouTube Short, X
 - Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/ch_reel_gender.mp4
+- Sound: the holiday music is already in the video. Keep its original audio; do not add a trending sound.
 - Caption:
 ```
 Lashes have no gender. Confidence looks good on everyone. Charles is serving it with the DIY Cluster Lash Kit. Tag someone who needs to hear it this Christmas. 💕
