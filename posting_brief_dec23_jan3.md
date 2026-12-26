@@ -25,7 +25,9 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 26, 12:28 PM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 26, 1:07 PM PT. Replace any earlier version of these; don't post them twice.
+- Stronger magazine retouch (blemishes removed, skin tone evened out) on every model photo and video from Dec 26 to Jan 3. Same files and links; re-post or re-schedule each one so the newest version is what goes out.
+- Dec 31, 4:00 PM: Kwanzaa day 6: Every lash placed like art. (new photo of Bri smiling with the tweezers)
 - Magazine retouch on every model photo and video from Dec 26 to Jan 3: all Kwanzaa day cards and reels (Neekko, Destiny, Unique, Annie Gold, Kaby, Bri, Jocelyne), Meet Neekko, Neekko and Unique Now Boarding, Unique week photo, both Tap to shop photos, the Education is key post, the three Kwanzaa emails, the Jan 2 Priscilla story, Meet The Owner and the Jan 3 launch post. Re-post or replace each one with the new file; same names, same captions.
 - Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new crisp audio, warmer color). Also its 1:45 PM story.
 - Dec 24, 2:00 PM: Merry Lashmas Eve: Cali with the DIY Cluster Lash Kit (new original holiday track with bass and chimes, cuts timed to the beat)
@@ -36,7 +38,7 @@ Latest update: Dec 26, 12:28 PM PT. Replace any earlier version of these; don't 
 - Dec 25, 5:00 PM: Merry Lashmas from Charles (now a video with the holiday song)
 - Dec 25, 9:00 PM: Now boarding: Charles (now a video with the holiday song)
 - Dec 25, 9:45 PM: Lashes have no gender (holiday song added)
-- Dec 26, 1:00 PM: Meet Neekko (new item)
+- Dec 26, 1:00 PM: Meet Neekko ("MEET NEEKKO" title added, stronger retouch)
 - Dec 26, 3:00 PM: Now boarding: Neekko, Kwanzaa edition (new softer photo of Neekko smiling with the crown case, softer pink background)
 - Dec 26, 4:00 PM: Kwanzaa day 1: Tag your lash family. (new smiling photo of Neekko, magazine retouch)
 - Dec 26, 5:00 PM: Kwanzaa day 1: Umoja, give back with us (new reel and caption)

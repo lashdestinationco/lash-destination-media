@@ -6,6 +6,7 @@
                                            brand colours and text left untouched
   mag_retouch.py video in.mp4 out.mp4      skin-only retouch on every frame; audio copied
 
+Every mode first removes small blemishes and evens out blotchy discoloration on the skin.
 Full retouch: skin smoothing that keeps pore texture (frequency separation),
 gentle S-curve contrast, highlight glow, lash and eye clarity, soft vignette.
 Skin-only retouch: the smoothing, glow and lash clarity, applied only where the
@@ -27,17 +28,61 @@ def skin_mask(u8):
     return cv2.GaussianBlur(m, (0, 0), u8.shape[1] / 300)
 
 
+def clean_skin(u8, sk):
+    """Remove small blemishes and even out blotchy discoloration, inside skin only."""
+    w = u8.shape[1]
+    lab = cv2.cvtColor(u8, cv2.COLOR_BGR2LAB).astype(np.float32)
+    L = lab[..., 0]
+    # blemishes: small round spots darker than their surroundings, well inside the skin
+    k = max(5, int(w / 90)) | 1
+    med = cv2.medianBlur(u8, k)
+    Lm = cv2.cvtColor(med, cv2.COLOR_BGR2LAB)[..., 0].astype(np.float32)
+    d = Lm - L
+    cand = ((d > 7) & (d < 45) & (sk > 0.9)).astype(np.uint8)
+    n, lab_i, st, _ = cv2.connectedComponentsWithStats(cand, 8)
+    spots = np.zeros_like(cand); amax = (w / 70) ** 2
+    for i in range(1, n):
+        x, y, ww, hh, a = st[i]
+        if 2 <= a <= amax and max(ww, hh) <= 2.2 * min(ww, hh) and a >= 0.45 * ww * hh:
+            spots[lab_i == i] = 255
+    if spots.any():
+        spots = cv2.dilate(spots, np.ones((3, 3), np.uint8), iterations=2)
+        u8 = cv2.inpaint(u8, spots, max(3, w // 400), cv2.INPAINT_TELEA)
+        lab = cv2.cvtColor(u8, cv2.COLOR_BGR2LAB).astype(np.float32)
+    # discoloration: pull mid-scale colour/brightness blotches toward the local skin tone,
+    # leaving big deviations (lips, brows, contour) alone
+    base_s, mid_s = w / 40.0, w / 260.0
+    for c, amt in ((0, 0.12), (1, 0.5), (2, 0.5)):
+        ch = lab[..., c]
+        dev = cv2.GaussianBlur(ch, (0, 0), mid_s) - cv2.GaussianBlur(ch, (0, 0), base_s)
+        keep = np.clip(1 - (np.abs(dev) - 6) / 6, 0, 1)
+        lab[..., c] = ch - dev * amt * keep * sk
+    return cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
+
+
 def retouch(u8, full):
     w = u8.shape[1]; sc = w / 2500.0
+    sk0 = skin_mask(u8)
+    u8 = clean_skin(u8, sk0)
     im = u8.astype(np.float32) / 255
-    sk = skin_mask(u8)[..., None]
-    d = max(5, int(9 * sc)) | 1
-    bil = cv2.bilateralFilter(u8, d, 26, 9 * sc + 2)
-    bil = cv2.bilateralFilter(bil, d, 20, 7 * sc + 2).astype(np.float32) / 255
-    fine = im - cv2.GaussianBlur(im, (0, 0), max(0.8, 1.2 * sc))
-    x = im * (1 - 0.55 * sk) + (bil + fine * 0.6) * (0.55 * sk)
+    sk = sk0[..., None]
+    # frequency separation: remove the bump-sized band (blemish texture, uneven patches),
+    # keep the fine pores and the large shading that gives the face its shape
+    hi = cv2.GaussianBlur(im, (0, 0), max(0.7, w / 1600.0))
+    lo = cv2.GaussianBlur(im, (0, 0), w / 160.0)
+    mid = hi - lo
+    gx = cv2.Sobel(cv2.cvtColor(lo, cv2.COLOR_BGR2GRAY), cv2.CV_32F, 1, 0)
+    gy = cv2.Sobel(cv2.cvtColor(lo, cv2.COLOR_BGR2GRAY), cv2.CV_32F, 0, 1)
+    edge = np.clip(1 - np.sqrt(gx ** 2 + gy ** 2) * (w / 60.0), 0, 1)[..., None]
+    lomid = cv2.GaussianBlur(im, (0, 0), w / 700.0) - lo
+    x = im - (mid - lomid * 0.5) * 0.85 * sk * edge
     if full:
-        x = np.clip(x + (x - 0.5) * 0.12 - 0.4 * (x - 0.5) ** 3, 0, 1)
+        # contrast on brightness only, so skin colour doesn't shift
+        lab = cv2.cvtColor(np.clip(x, 0, 1), cv2.COLOR_BGR2LAB)
+        l = lab[..., 0] / 100.0
+        l = np.clip(l + (l - 0.5) * 0.10 - 0.35 * (l - 0.5) ** 3, 0, 1)
+        lab[..., 0] = l * 100
+        x = cv2.cvtColor(lab, cv2.COLOR_LAB2BGR)
     lum = cv2.cvtColor(np.clip(x, 0, 1), cv2.COLOR_BGR2GRAY)
     hl = np.clip((lum - 0.5) / 0.4, 0, 1)[..., None]
     glow = cv2.GaussianBlur(x * hl, (0, 0), 22 * sc + 2)
