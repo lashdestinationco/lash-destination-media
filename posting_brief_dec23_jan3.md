@@ -25,7 +25,8 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 26, 12:06 PM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 26, 12:22 PM PT. Replace any earlier version of these; don't post them twice.
+- Magazine retouch on every model photo and video from Dec 26 to Jan 3: all Kwanzaa day cards and reels (Neekko, Destiny, Unique, Annie Gold, Kaby, Bri, Jocelyne), Meet Neekko, Neekko and Unique Now Boarding, Unique week photo, both Tap to shop photos, the Education is key post, the three Kwanzaa emails, the Jan 2 Priscilla story, Meet The Owner and the Jan 3 launch post. Re-post or replace each one with the new file; same names, same captions.
 - Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new crisp audio, warmer color). Also its 1:45 PM story.
 - Dec 24, 2:00 PM: Merry Lashmas Eve: Cali with the DIY Cluster Lash Kit (new original holiday track with bass and chimes, cuts timed to the beat)
 - Dec 24, 2:15 PM: Story: Merry Lashmas Eve with Cali (new item)
@@ -41,6 +42,13 @@ Latest update: Dec 26, 12:06 PM PT. Replace any earlier version of these; don't 
 - Dec 26, 5:00 PM: Kwanzaa day 1: Umoja, give back with us (new reel and caption)
 - Dec 26, 6:00 PM: Tap to shop: 7-Piece Lash Strip Collection (new item)
 - Dec 28, 4:00 PM: Kwanzaa day 3: Pass the fan (new image)
+- Dec 26, 7:00 AM: Kwanzaa day 1: Umoja (Unity) (new item, opens the day)
+- Dec 27, 7:00 AM: Kwanzaa day 2: Kujichagulia (Self-Determination) (new item, opens the day)
+- Dec 28, 7:00 AM: Kwanzaa day 3: Ujima (Collective Work & Responsibility) (new item, opens the day)
+- Dec 29, 7:00 AM: Kwanzaa day 4: Ujamaa (Cooperative Economics) (new item, opens the day)
+- Dec 30, 7:00 AM: Kwanzaa day 5: Nia (Purpose) (new item, opens the day)
+- Dec 31, 7:00 AM: Kwanzaa day 6: Kuumba (Creativity) (new item, opens the day)
+- Jan 1, 7:00 AM: Kwanzaa day 7: Imani (Faith) (new item, opens the day)
 - Jan 3, 3:00 PM: DIY Diaries: Why book an appointment when you are the appointment? (new item)
 
 
@@ -348,6 +356,20 @@ New post on @lashdestination. Tap to see it.
 
 ## Saturday, December 26
 
+### 7:00 AM: Kwanzaa day 1: Umoja (Unity)
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_principle_1.jpg
+- Caption:
+```
+Happy Kwanzaa. Day 1: Umoja (oo-MOH-jah), Unity. 🖤❤️💚
+
+Umoja means unity. Today we celebrate the strength of family, friends and community, the people who show up for us.
+
+Share this with your Lash Fam and celebrate with us all 7 days.
+.
+#HappyKwanzaa #Kwanzaa #Umoja #7DaysOfLashing #LashDestination #LashFam
+```
+
 ### 10:00 AM: Kwanzaa day 1: Tag your lash family.
 - Post to: Instagram post, Facebook post, X
 - Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_d1_b.jpg
@@ -444,6 +466,20 @@ Tap to shop what's in Neekko's hand: the 7-Piece Lash Strip Collection ($98). Bu
 ```
 
 ## Sunday, December 27
+
+### 7:00 AM: Kwanzaa day 2: Kujichagulia (Self-Determination)
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_principle_2.jpg
+- Caption:
+```
+Happy Kwanzaa. Day 2: Kujichagulia (koo-jee-chah-goo-LEE-ah), Self-Determination. 🖤❤️💚
+
+Kujichagulia means self-determination. Today we define ourselves, name ourselves and speak for ourselves.
+
+Share this with your Lash Fam and celebrate with us all 7 days.
+.
+#HappyKwanzaa #Kwanzaa #Kujichagulia #7DaysOfLashing #LashDestination #LashFam
+```
 
 ### 9:00 AM: Kwanzaa day 2: Meet Destiny
 - Post to: Instagram Reel, Facebook Reel, TikTok, YouTube Short, X
@@ -543,6 +579,20 @@ Book: https://lashdestination.com
 ```
 
 ## Monday, December 28
+
+### 7:00 AM: Kwanzaa day 3: Ujima (Collective Work & Responsibility)
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_principle_3.jpg
+- Caption:
+```
+Happy Kwanzaa. Day 3: Ujima (oo-JEE-mah), Collective Work & Responsibility. 🖤❤️💚
+
+Ujima means collective work & responsibility. Today we build our community side by side and solve problems as one.
+
+Share this with your Lash Fam and celebrate with us all 7 days.
+.
+#HappyKwanzaa #Kwanzaa #Ujima #7DaysOfLashing #LashDestination #LashFam
+```
 
 ### 12:00 PM: Kwanzaa day 3: Meet Unique
 - Post to: Instagram Reel, Facebook Reel, TikTok, YouTube Short, X
@@ -648,6 +698,20 @@ Book: https://lashdestination.com
 
 ## Tuesday, December 29
 
+### 7:00 AM: Kwanzaa day 4: Ujamaa (Cooperative Economics)
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_principle_4.jpg
+- Caption:
+```
+Happy Kwanzaa. Day 4: Ujamaa (oo-jah-MAH), Cooperative Economics. 🖤❤️💚
+
+Ujamaa means cooperative economics. Today we build and support our own businesses and grow together.
+
+Share this with your Lash Fam and celebrate with us all 7 days.
+.
+#HappyKwanzaa #Kwanzaa #Ujamaa #7DaysOfLashing #LashDestination #LashFam
+```
+
 ### 12:00 PM: Kwanzaa day 4: Every booking keeps a dream open.
 - Post to: Instagram post, Facebook post, X
 - Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_d4_q3.jpg
@@ -752,6 +816,20 @@ Book: https://lashdestination.com
 
 ## Wednesday, December 30
 
+### 7:00 AM: Kwanzaa day 5: Nia (Purpose)
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_principle_5.jpg
+- Caption:
+```
+Happy Kwanzaa. Day 5: Nia (NEE-ah), Purpose. 🖤❤️💚
+
+Nia means purpose. Today we commit to building our community and restoring our people to their greatness.
+
+Share this with your Lash Fam and celebrate with us all 7 days.
+.
+#HappyKwanzaa #Kwanzaa #Nia #7DaysOfLashing #LashDestination #LashFam
+```
+
 ### 12:00 PM: Kwanzaa day 5: Blink with purpose.
 - Post to: Instagram post, Facebook post, X
 - Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_d5_a.jpg
@@ -800,6 +878,20 @@ Book: https://lashdestination.com
 ```
 
 ## Thursday, December 31
+
+### 7:00 AM: Kwanzaa day 6: Kuumba (Creativity)
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_principle_6.jpg
+- Caption:
+```
+Happy Kwanzaa. Day 6: Kuumba (koo-OOM-bah), Creativity. 🖤❤️💚
+
+Kuumba means creativity. Today we leave our community more beautiful than we found it.
+
+Share this with your Lash Fam and celebrate with us all 7 days.
+.
+#HappyKwanzaa #Kwanzaa #Kuumba #7DaysOfLashing #LashDestination #LashFam
+```
 
 ### 9:00 AM: Kwanzaa day 6: New year. Same creativity. New lashes.
 - Post to: Instagram post, Facebook post, X
@@ -904,6 +996,20 @@ Book: https://lashdestination.com
 ```
 
 ## Friday, January 1
+
+### 7:00 AM: Kwanzaa day 7: Imani (Faith)
+- Post to: Instagram post, Facebook post, X
+- Media: https://raw.githubusercontent.com/lashdestinationco/lash-destination-media/main/media/kw_principle_7.jpg
+- Caption:
+```
+Happy Kwanzaa. Day 7: Imani (ee-MAH-nee), Faith. 🖤❤️💚
+
+Imani means faith. Today we believe in our people, our families and the rightness of our struggle.
+
+Share this with your Lash Fam and celebrate with us all 7 days.
+.
+#HappyKwanzaa #Kwanzaa #Imani #7DaysOfLashing #LashDestination #LashFam
+```
 
 ### 12:00 PM: Kwanzaa day 7: Faith in yourself looks good on you.
 - Post to: Instagram post, Facebook post, X
