@@ -25,7 +25,7 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 26, 11:21 AM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 26, 12:06 PM PT. Replace any earlier version of these; don't post them twice.
 - Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new crisp audio, warmer color). Also its 1:45 PM story.
 - Dec 24, 2:00 PM: Merry Lashmas Eve: Cali with the DIY Cluster Lash Kit (new original holiday track with bass and chimes, cuts timed to the beat)
 - Dec 24, 2:15 PM: Story: Merry Lashmas Eve with Cali (new item)
@@ -37,6 +37,7 @@ Latest update: Dec 26, 11:21 AM PT. Replace any earlier version of these; don't 
 - Dec 25, 9:45 PM: Lashes have no gender (holiday song added)
 - Dec 26, 1:00 PM: Meet Neekko (new item)
 - Dec 26, 3:00 PM: Now boarding: Neekko, Kwanzaa edition (new softer photo of Neekko smiling with the crown case, softer pink background)
+- Dec 26, 4:00 PM: Kwanzaa day 1: Tag your lash family. (new smiling photo of Neekko, magazine retouch)
 - Dec 26, 5:00 PM: Kwanzaa day 1: Umoja, give back with us (new reel and caption)
 - Dec 26, 6:00 PM: Tap to shop: 7-Piece Lash Strip Collection (new item)
 - Dec 28, 4:00 PM: Kwanzaa day 3: Pass the fan (new image)
