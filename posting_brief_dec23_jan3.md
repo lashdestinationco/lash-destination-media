@@ -25,10 +25,15 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 28, 12:08 PM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 28, 3:30 PM PT. Replace any earlier version of these; don't post them twice.
+- Kwanzaa cards Dec 28 to Jan 1 now use the finished studio stills (new photos, same captions). Replace any earlier version of each:
+  - Dec 28, 7:00 PM: Kwanzaa day 3: We lift each other up. (Unique with the fan)
+  - Dec 29: Kwanzaa day 4: Buy Black. Buy small. Buy lashes. and Self-care that keeps the community glowing. (Annie Gold, the cleanser)
+  - Dec 30: Kwanzaa day 5: Blink with purpose. and Seven days. Seven sets. (Kaby, the crown case)
+  - Dec 31, 12:00 PM: Kwanzaa day 6: Main character, my creation. (Bri)
+  - Dec 31, 4:00 PM: Kwanzaa day 6: Every lash placed like art. (Bri with the tweezers)
+  - Jan 1: Kwanzaa day 7: Faith in yourself looks good on you. and Packed my faith and my lashes for 2027. (Jocelyne)
 - Stronger magazine retouch (blemishes removed, skin tone evened out) on every model photo and video from Dec 26 to Jan 3. Same files and links; re-post or re-schedule each one so the newest version is what goes out.
-- Dec 31, 12:00 PM: Kwanzaa day 6: Main character, my creation. (new editorial photo of Bri)
-- Dec 31, 4:00 PM: Kwanzaa day 6: Every lash placed like art. (new photo of Bri smiling with the tweezers)
 - Magazine retouch on every model photo and video from Dec 26 to Jan 3: all Kwanzaa day cards and reels (Neekko, Destiny, Unique, Annie Gold, Kaby, Bri, Jocelyne), Meet Neekko, Neekko and Unique Now Boarding, Unique week photo, both Tap to shop photos, the Education is key post, the three Kwanzaa emails, the Jan 2 Priscilla story, Meet The Owner and the Jan 3 launch post. Re-post or replace each one with the new file; same names, same captions.
 - Dec 24, 1:30 PM: Merry Lashmas Eve with Priscilla (new reel: Lashmas Eve text, new crisp audio, warmer color). Also its 1:45 PM story.
 - Dec 24, 2:00 PM: Merry Lashmas Eve: Cali with the DIY Cluster Lash Kit (new original holiday track with bass and chimes, cuts timed to the beat)
