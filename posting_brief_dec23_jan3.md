@@ -25,7 +25,8 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 28, 3:45 PM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 28, 4:00 PM PT. Replace any earlier version of these; don't post them twice.
+- Jan 2: Meet The Owner reel (now full 1080p, sharper; same video and audio)
 - Dec 28, 5:00 PM: Now Boarding with Unique (new finished studio photo of her with the fan)
 - Jan 2: 12 Days of Lashmas: A lash appointment with Priscilla (new finished studio photo)
 - Jan 3: LASH magazine cover with Jocelyne and the crown case (new finished studio photo, sharper full-size cover)
