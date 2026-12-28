@@ -25,7 +25,10 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 28, 3:30 PM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 28, 3:45 PM PT. Replace any earlier version of these; don't post them twice.
+- Dec 28, 5:00 PM: Now Boarding with Unique (new finished studio photo of her with the fan)
+- Jan 2: 12 Days of Lashmas: A lash appointment with Priscilla (new finished studio photo)
+- Jan 3: LASH magazine cover with Jocelyne and the crown case (new finished studio photo, sharper full-size cover)
 - Kwanzaa cards Dec 28 to Jan 1 now use the finished studio stills (new photos, same captions). Replace any earlier version of each:
   - Dec 28, 7:00 PM: Kwanzaa day 3: We lift each other up. (Unique with the fan)
   - Dec 29: Kwanzaa day 4: Buy Black. Buy small. Buy lashes. and Self-care that keeps the community glowing. (Annie Gold, the cleanser)
