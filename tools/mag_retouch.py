@@ -101,6 +101,52 @@ def retouch(u8, full):
     return (np.clip(x, 0, 1) * 255).astype(np.uint8)
 
 
+def grade_skin_mask(u8):
+    """Stricter skin mask for the colour grade: pink studio backdrops share skin's
+    hue and red level, but skin always sits lower on the blue-difference channel."""
+    ycc = cv2.cvtColor(u8, cv2.COLOR_BGR2YCrCb).astype(np.float32)
+    m = np.clip((114 - ycc[..., 2]) / 6.0, 0, 1) * np.clip((ycc[..., 1] - 138) / 8.0, 0, 1)
+    m = cv2.morphologyEx((m * 255).astype(np.uint8), cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)).astype(np.float32) / 255
+    return cv2.GaussianBlur(m, (0, 0), 2)
+
+
+def editorial_grade(u8, full):
+    """Editorial stills look: warm golden skin with a luminous sheen on the high points,
+    rich deep shadows, vivid colour and crisp detail. Full mode grades the whole photo;
+    post mode grades only the skin and the area right around it, so text and brand
+    colours stay as designed."""
+    w = u8.shape[1]
+    f = cv2.cvtColor(u8, cv2.COLOR_BGR2LAB).astype(np.float32)
+    L, A, B = f[..., 0] / 255.0, f[..., 1] - 128, f[..., 2] - 128
+    s = grade_skin_mask(u8)
+    # warm, golden skin; a touch warmer overall in full mode
+    A = A + 1.0 * s + (0.4 if full else 0)
+    B = B + 3.5 * s + (1.0 if full else 0)
+    # vibrance: lift the muted colours more than the strong ones
+    c = np.sqrt(A ** 2 + B ** 2)
+    v = 1 + 0.12 * np.clip(1 - c / 60.0, 0, 1)
+    A, B = A * v, B * v
+    # gentle depth: slightly richer shadows, brighter mids
+    L = np.clip(L + (L - 0.5) * 0.07 - 0.15 * (L - 0.5) ** 3, 0, 1)
+    # sheen: a soft lift on the high points of the skin (cheekbones, nose, shoulders)
+    hi = np.clip(L - cv2.GaussianBlur(L, (0, 0), w / 70.0), 0, None)
+    # keep the sheen and bloom inside the skin so no light rim forms along the outline
+    core = cv2.GaussianBlur(cv2.erode(s, np.ones((max(3, w // 90),) * 2, np.uint8)), (0, 0), max(1.0, w / 500.0))
+    L = L + cv2.GaussianBlur(hi, (0, 0), w / 300.0) * 0.55 * core
+    # fine clarity only (no wide radius, so no halos): eyes, lashes, hair, jewellery
+    L = L + (L - cv2.GaussianBlur(L, (0, 0), max(0.8, w / 600.0))) * 0.35 * (1 - 0.6 * s)
+    # soft bloom on the brightest skin highlights
+    bloom = cv2.GaussianBlur(np.clip((L - 0.62) / 0.38, 0, 1) * core, (0, 0), w / 80.0) * core
+    L = 1 - (1 - L) * (1 - 0.10 * bloom)
+    g = np.stack([np.clip(L, 0, 1) * 255, A + 128, B + 128], -1)
+    out = cv2.cvtColor(np.clip(g, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR).astype(np.float32)
+    if full:
+        return out.astype(np.uint8)
+    region = cv2.GaussianBlur(cv2.dilate((s > 0.3).astype(np.uint8), np.ones((9, 9), np.uint8)).astype(np.float32),
+                              (0, 0), 6)[..., None]
+    return (u8 * (1 - region) + out * region).astype(np.uint8)
+
+
 def video(src, dst):
     info = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
                                                'stream=width,height,r_frame_rate', '-of', 'json', src]))['streams'][0]
