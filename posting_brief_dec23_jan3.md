@@ -25,7 +25,7 @@ How to do it:
 9. On any item marked "Sound: the music is already in the video", keep the video's own audio and don't add a trending sound.
 
 ## Updated items (re-edited after Dec 23, 7:42 PM PT)
-Latest update: Dec 26, 1:07 PM PT. Replace any earlier version of these; don't post them twice.
+Latest update: Dec 28, 12:06 PM PT. Replace any earlier version of these; don't post them twice.
 - Stronger magazine retouch (blemishes removed, skin tone evened out) on every model photo and video from Dec 26 to Jan 3. Same files and links; re-post or re-schedule each one so the newest version is what goes out.
 - Dec 31, 4:00 PM: Kwanzaa day 6: Every lash placed like art. (new photo of Bri smiling with the tweezers)
 - Magazine retouch on every model photo and video from Dec 26 to Jan 3: all Kwanzaa day cards and reels (Neekko, Destiny, Unique, Annie Gold, Kaby, Bri, Jocelyne), Meet Neekko, Neekko and Unique Now Boarding, Unique week photo, both Tap to shop photos, the Education is key post, the three Kwanzaa emails, the Jan 2 Priscilla story, Meet The Owner and the Jan 3 launch post. Re-post or replace each one with the new file; same names, same captions.
@@ -43,7 +43,7 @@ Latest update: Dec 26, 1:07 PM PT. Replace any earlier version of these; don't p
 - Dec 26, 4:00 PM: Kwanzaa day 1: Tag your lash family. (new smiling photo of Neekko, magazine retouch)
 - Dec 26, 5:00 PM: Kwanzaa day 1: Umoja, give back with us (new reel and caption)
 - Dec 26, 6:00 PM: Tap to shop: 7-Piece Lash Strip Collection (new item)
-- Dec 28, 4:00 PM: Kwanzaa day 3: Pass the fan (new image)
+- Dec 28, 7:30 PM: Kwanzaa day 3: Pass the fan (new image: the fan only, no model; caption updated)
 - Dec 26, POST NOW: Kwanzaa day 1: Umoja (Unity) (new item; its 7:00 AM slot passed, post it right away)
 - Dec 27, 7:00 AM: Kwanzaa day 2: Kujichagulia (Self-Determination) (new item, opens the day)
 - Dec 28, 7:00 AM: Kwanzaa day 3: Ujima (Collective Work & Responsibility) (new item, opens the day)
@@ -664,7 +664,7 @@ Book: https://lashdestination.com
 ```
 Pass the fan. We keep each other cool.
 
-Share the fan, share the tips, keep the whole crew lashed and glue-dry. Unique never leaves home without hers.
+Share the fan, share the tips, keep the whole crew lashed and glue-dry. Pocket-size, rechargeable and made for sharing.
 
 Featured: Handheld Lash Fan ($18)
 Shop: https://lashdestination.com/shop
